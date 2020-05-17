@@ -4,5 +4,4 @@ Spring Boot helps people to create their applications which are runnable, and ba
 
 ### UML DIAGRAM
 
-[uml diagram](![](https://github.com/advancepro/Web_Master/blob/master/diagram.png))
-![](https://github.com/advancepro/Web_Master/blob/master/diagram.png)
+[uml diagram](https://github.com/advancepro/Web_Master/blob/master/diagram.png)![](https://github.com/advancepro/Web_Master/blob/master/diagram.png)
