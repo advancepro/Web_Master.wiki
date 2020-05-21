@@ -4,4 +4,4 @@ A Project Report is a document which provides details on the overall picture of 
 
 [Click here to view the Project Report 'Word doc'](https://github.com/advancepro/Web_Master/blob/master/MOBILE%20APP%20WEB%20SERVICES%20SITE%20WITH%20SPRING%20BOOT%20FRAMEWORK.docx)
 
-[Click here to view the Project Report 'PDF File'](https://github.com/advancepro/Web_Master/blob/master/Report.pdf)
+[Click here to view the Project Report 'PDF doc'](https://github.com/advancepro/Web_Master/blob/master/report.pdf)
